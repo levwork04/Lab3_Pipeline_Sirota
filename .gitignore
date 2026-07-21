@@ -1,0 +1,8 @@
+build/
+.idea/
+.vscode/
+*.o
+pipeline_app
+*.log
+data/
+.DS_Store
